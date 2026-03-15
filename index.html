@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeuroScan AI</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="overline">NeuroScan AI</p>
+        <h1>Suivi biopsie IRM</h1>
+        <p id="app-version" class="overline">version chargement...</p>
+      </div>
+      <nav>
+        <button id="nav-dashboard" class="ghost-button" type="button">Dashboard</button>
+        <button id="nav-new" class="ghost-button" type="button">Nouveau dossier</button>
+        <button id="nav-ai" class="ghost-button" type="button">Traitements IA</button>
+      </nav>
+    </header>
+
+    <main class="main-container">
+      <section id="view-dashboard" class="view"></section>
+      <section id="view-new" class="view hidden"></section>
+      <section id="view-patient" class="view hidden"></section>
+      <section id="view-ai" class="view hidden"></section>
+    </main>
+
+    <script src="app.js?v=20260315-06" defer></script>
+  </body>
+</html>
